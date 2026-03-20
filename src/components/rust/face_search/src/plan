@@ -1,0 +1,8 @@
+okay so we will accept a FaceRequest which is just b64 encoded image data
+face_search must handle database access for facial embeddings
+face_search has no concept of what lays beyond the zmq connection. This service only runs inference on groups of faces
+thats it nothing more nothing less
+
+
+
+any invalid query will be  filtered out before being sent here
